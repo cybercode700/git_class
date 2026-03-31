@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-<h1>My First music app</h1>
+<h1>My First music app git_class</h1>
 
 readonly APP_NAME="${APP_NAME:-musicplayer}"
 readonly BASE_DIR="/opt/${APP_NAME}"
